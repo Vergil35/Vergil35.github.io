@@ -1,0 +1,4 @@
+# Son Oda: Gece Pansiyonu — app-ads.txt şablonu (AdMob)
+# pub-5027581783027205 yerine AdMob yayıncı kimliğini yaz (AdMob → Ayarlar → Hesap bilgileri → Yayıncı kimliği),
+# bu satırların başındaki # işaretli açıklamaları silmen gerekmez. Dosya web sitenin köküne konur: https://siteadın.com/app-ads.txt
+google.com, pub-5027581783027205, DIRECT, f08c47fec0942fa0
